@@ -1,0 +1,749 @@
+{
+ "Yanaka Ginza": [
+  "谷中银座商店街",
+  "1950 年代起的老商店街，约 60 家店铺和餐馆。"
+ ],
+ "Chocolatier Inamura Shozo": [
+  "稻村省三巧克力店",
+  "高级法式甜点和巧克力，店内有少量座位。"
+ ],
+ "Seiyoken, Grill Fukushima": [
+  "精养轩 Grill 福岛",
+  ""
+ ],
+ "Ameyoko Shopping District": [
+  "阿美横商店街",
+  ""
+ ],
+ "Ōjō": [
+  "王城（喫茶店）",
+  "复古装潢的老喫茶店，供应各式西餐简餐，气氛随意。"
+ ],
+ "Kurofunetei": [
+  "黑船亭",
+  "1902 年创业的西餐老店，炖牛肉、炸猪排、蛋包饭等经典洋食。"
+ ],
+ "Yanagiya Taiyaki": [
+  "柳屋鲷鱼烧",
+  ""
+ ],
+ "Occitanial": [
+  "",
+  "只有几张桌子的精致小店，做造型讲究的法式马卡龙和蛋糕。"
+ ],
+ "Imahan Delicatessen": [
+  "今半 惣菜店",
+  ""
+ ],
+ "Baan Rak Ningyocho Honten Thai Massage": [
+  "Baan Rak 泰式按摩 人形町本店",
+  "泰式拉伸按摩、指压，也有孕期护理。"
+ ],
+ "Suitengu Shrine": [
+  "水天宫",
+  "祈求顺产和求子的神社，有一座有名的狗雕像。"
+ ],
+ "Ningyocho Imahan": [
+  "人形町今半",
+  ""
+ ],
+ "Komatsuya": [
+  "小松屋",
+  "简朴的青年旅舍，有休息厅、图书角和共用小厨房。"
+ ],
+ "KYUEI MELON PAN": [
+  "",
+  ""
+ ],
+ "Tsukishima Monja Moheji": [
+  "月岛文字烧 もへじ",
+  ""
+ ],
+ "ブーランジェリー パンタレイ": [
+  "Boulangerie Panta Rei 面包店",
+  ""
+ ],
+ "KEN'S CAFE TOKYO KIYOSUMI SHIRAKAWA": [
+  "Ken's Cafe 东京 清澄白河店",
+  ""
+ ],
+ "KOFFEE MAMEYA -Kakeru-": [
+  "",
+  "极简风格的咖啡豆专门店，现磨饮品，咖啡师很懂行。"
+ ],
+ "Museum of Contemporary Art Tokyo (MOT)": [
+  "东京都现代美术馆",
+  "常设展和特展兼有，展出日本和海外艺术家的作品，建筑是 1990 年代的地标。"
+ ],
+ "Daikokuya Tempura": [
+  "大黑家天妇罗",
+  "几十年的老店，招牌是炸虾天妇罗，也有金枪鱼和鲷鱼刺身。"
+ ],
+ "Asakusa Mugitoro Main Branch": [
+  "浅草 麦とろ 本店",
+  "以麦饭配山药泥闻名的老店，有自助餐，还有屋顶座位。"
+ ],
+ "Imahan Honten": [
+  "浅草今半 本店",
+  "老字号寿喜烧店，有桌席、榻榻米和包间。"
+ ],
+ "Pelican Bakery": [
+  "鹈鹕面包店（パンのペリカン）",
+  "几十年的老面包店，只做吐司和餐包，以嚼劲出名。"
+ ],
+ "Atelier Kohta Kagurazaka": [
+  "Atelier Kohta 神乐坂店",
+  "吧台式甜点店，现场装盘的蛋糕和甜点，也可外带。"
+ ],
+ "うお輝": [
+  "鱼辉",
+  ""
+ ],
+ "中村食糧": [
+  "中村食粮",
+  ""
+ ],
+ "Patisserie K. Vincent": [
+  "",
+  "朴素的法式甜点店，有千层酥、焦糖布丁等经典款。"
+ ],
+ "Pain des Philosophes": [
+  "",
+  "很小的法式面包店，手工面包和酥皮点心口碑很好，门口有小露台。"
+ ],
+ "Gyozanomise Okei": [
+  "饺子之店 おけ以",
+  "热闹的平价中餐馆，饺子和汤面最受欢迎。"
+ ],
+ "Zako-ya Izakaya": [
+  "",
+  ""
+ ],
+ "Naruto taiyaki shimokitazawa": [
+  "鸣门鲷鱼烧 下北泽店",
+  ""
+ ],
+ "202カリー堂": [
+  "202 咖喱堂",
+  ""
+ ],
+ "Sunday Brunch Shimokitazawa": [
+  "",
+  "法式吐司、意面和蛋糕，清水混凝土空间里摆满绿植。"
+ ],
+ "mocha 下北沢店": [
+  "mocha 下北泽店（古着）",
+  ""
+ ],
+ "Na Camo guro": [
+  "",
+  "以鸭肉为主题的套餐料理，摆盘讲究，店内光线偏暗。"
+ ],
+ "中目黒高架下": [
+  "中目黑高架下",
+  ""
+ ],
+ "Daikanyama T-Site": [
+  "代官山茑屋书店 T-Site",
+  "书店综合体，有音乐、影像和古书区，还有咖啡厅和休息室。"
+ ],
+ "Kushiwakamaru": [
+  "串若丸",
+  "很受欢迎的烤鸡串店，当地气氛浓，配啤酒和清酒。"
+ ],
+ "Nakame Sakaba 阿弥頭(AMUSE/アミューズ)": [
+  "中目酒场 阿弥头",
+  ""
+ ],
+ "FRAMES Nakameguro": [
+  "",
+  "明亮时髦的咖啡馆，有露台，供应各国小吃、茶、咖啡和甜点。"
+ ],
+ "本田商店 中目黒": [
+  "本田商店 中目黑（拉面）",
+  ""
+ ],
+ "Toridashioden Samon": [
+  "鸡汤关东煮 さもん",
+  "热闹的现代小店，主打关东煮，配日本酒。"
+ ],
+ "OPEN NAKAMEGURO": [
+  "",
+  "宽敞的极简咖啡店，有简餐和带顶棚的露台，还能租作活动场地。"
+ ],
+ "GINZA SEMBIKIYA": [
+  "银座千疋屋",
+  "水果老铺的甜点店，水果蛋糕、甜点、三明治和咖啡，气氛轻松。"
+ ],
+ "KITTE Marunouchi": [
+  "KITTE 丸之内",
+  "东京站前的商场，7 层商店、餐厅和服务设施。"
+ ],
+ "Armani/Ristorante": [
+  "",
+  "精品店 10 楼的意大利餐厅，有下午茶、鸡尾酒和精致意菜。"
+ ],
+ "鳴門金時本舗 栗尾商店": [
+  "鸣门金时本铺 栗尾商店（烤红薯）",
+  ""
+ ],
+ "Hamanoya Parlour": [
+  "",
+  "1960 年代风格的复古咖啡馆，招牌是白吐司做的咸甜三明治，也有咖啡和蛋糕。"
+ ],
+ "Ginza Kimuraya": [
+  "银座木村家",
+  ""
+ ],
+ "Koiwainojo Ekyutotokyoten": [
+  "小岩井农场 ecute 东京店",
+  ""
+ ],
+ "かね田": [
+  "かね田",
+  ""
+ ],
+ "果実園リーベル 日比谷シャンテ店": [
+  "果实园 Liebe 日比谷 Chanter 店",
+  ""
+ ],
+ "丸の内タニタ食堂": [
+  "丸之内 Tanita 食堂（健康定食）",
+  ""
+ ],
+ "Yurakucho Sanchoku Inshokugai / Yurakucho Farm to Table Dining Alley": [
+  "有乐町产直饮食街",
+  "铁道高架下的一排小店，吃日本各地的海鲜、猪肉和牛肉料理。"
+ ],
+ "Hashigo Ginza Hon-ten": [
+  "はしご 银座本店（担担面）",
+  ""
+ ],
+ "GINZA SIX": [
+  "",
+  "数百家店铺、大量奢侈品牌，屋顶有花园。"
+ ],
+ "Blondoll": [
+  "",
+  "",
+  "裤子穿着舒服"
+ ],
+ "北〇銀座店": [
+  "北〇 银座店",
+  ""
+ ],
+ "Renga-Tei": [
+  "炼瓦亭",
+  "老派洋食店，西餐的做法和摆盘带着日式风格。"
+ ],
+ "Ginza Kagari Main Branch": [
+  "银座 篝 本店",
+  "轻松的拉面店，环境简洁现代。"
+ ],
+ "Le Nougat": [
+  "",
+  "巴黎风小酒馆，欧式料理，周末有早午餐，带户外座位。"
+ ],
+ "Furutoshi": [
+  "",
+  "现代简洁的空间，欧陆风格的产地直送料理，酒单丰富。"
+ ],
+ "Zurriola": [
+  "",
+  "高级餐厅，季节性的创意西班牙套餐配葡萄酒。"
+ ],
+ "Rokurinsha": [
+  "六厘舍（沾面）",
+  ""
+ ],
+ "観音山フルーツパーラー銀座店": [
+  "观音山水果 Parlour 银座店",
+  ""
+ ],
+ "Misokatsu Yabaton": [
+  "味噌炸猪排 矢场とん",
+  ""
+ ],
+ "Sanseidō Bookstore Yurakucho": [
+  "三省堂书店 有乐町店",
+  ""
+ ],
+ "Tsukiji Gindaco Highball-Yokocho - Higashi-Ginza": [
+  "筑地银だこ 嗨棒横丁 东银座",
+  ""
+ ],
+ "Ginza West Ginza Parlor": [
+  "银座 West 本店",
+  ""
+ ],
+ "Zunda Saryo": [
+  "毛豆茶寮（ずんだ茶寮）",
+  "小小的外卖铺，卖用毛豆泥做的甜点，是仙台一带的特产。"
+ ],
+ "Ginza Fukurokuju": [
+  "银座 福禄寿",
+  ""
+ ],
+ "Kakoiya Marunouchi Oazo store": [
+  "",
+  ""
+ ],
+ "銀座ちかみつ": [
+  "银座 ちかみつ",
+  ""
+ ],
+ "TEMPURA GINZA ONODERA Flagship store": [
+  "天妇罗 银座 小野寺 旗舰店",
+  ""
+ ],
+ "Hibiya Park": [
+  "日比谷公园",
+  "西式城市公园，有花坛、露天音乐堂和公会堂。"
+ ],
+ "Tokyo Midtown Yaesu": [
+  "东京中城八重洲",
+  ""
+ ],
+ "Ginza Choshoku Lab": [
+  "银座 朝食 Lab",
+  ""
+ ],
+ "Kisa You Ginza": [
+  "",
+  "温馨的小店，主打日式煎蛋卷配米饭，环境简单。"
+ ],
+ "Shiseido Parlour": [
+  "资生堂 Parlour",
+  ""
+ ],
+ "Chawari Meguro": [
+  "茶割 目黑",
+  ""
+ ],
+ "Mouko Tanmen Nakamoto Meguro": [
+  "蒙古汤面 中本 目黑店（辣味拉面）",
+  ""
+ ],
+ "果実園リーベル 目黒店": [
+  "果实园 Liebe 目黑店",
+  ""
+ ],
+ "Nogami Megurohanbaiten": [
+  "乃が美 目黑贩卖店（生吐司）",
+  ""
+ ],
+ "MILKLAND HOKKAIDO TOKYO": [
+  "",
+  ""
+ ],
+ "Alpha Beta Coffee Club": [
+  "",
+  "全天早餐和午间简餐，有招牌拼配咖啡，是一家休闲连锁咖啡馆。"
+ ],
+ "patisserie Paris S'eveille": [
+  "",
+  "高档法式甜点店，有酥皮点心、蛋糕和挞，也供应饮品。",
+  "要预约"
+ ],
+ "Trainchi Jiyugaoka": [
+  "Trainchi 自由之丘（车站旁商业设施）",
+  ""
+ ],
+ "Sakaba Shinatora Jiyūgaoka": [
+  "酒场 シナトラ 自由之丘",
+  ""
+ ],
+ "Yamamoto no Hamburg Jiyūgaoka": [
+  "山本的汉堡排 自由之丘",
+  "温馨的汉堡排店，配料选择多，还有自制果汁、鸡尾酒和葡萄酒。"
+ ],
+ "katakana": [
+  "",
+  "选物店，有日本各地设计师的伴手礼、家居用品和小件艺术品。"
+ ],
+ "ヘンリーズバーガー自由ヶ丘": [
+  "Henry's Burger 自由之丘",
+  ""
+ ],
+ "Shiseido Parlour Jiyugaoka": [
+  "资生堂 Parlour 自由之丘",
+  ""
+ ],
+ "パーラー ローレル Parlour Laurel": [
+  "Parlour Laurel",
+  ""
+ ],
+ "Kosoan": [
+  "古桑庵",
+  ""
+ ],
+ "Le Ressort": [
+  "",
+  "小巧现代的法式面包店，有夹馅法棍、水果挞和可颂。"
+ ],
+ "Shiroichi": [
+  "白一（牛奶冰淇淋）",
+  ""
+ ],
+ "Fuglen Tokyo": [
+  "",
+  "复古木质装潢，卖咖啡、鸡尾酒和北欧烘焙点心。"
+ ],
+ "Nata de Cristiano": [
+  "",
+  "常排队的小店，做传统葡式蛋挞。"
+ ],
+ "Path": [
+  "",
+  "工业风法式咖啡馆，白天早餐、面包和咖啡，晚上是晚餐。"
+ ],
+ "Shibuya Publishing & Booksellers": [
+  "涩谷出版与书店",
+  "有个性的书店，卖当代读物和帆布袋之类的设计小物。"
+ ],
+ "【アボカド屋マドッシュカフェ 渋谷キャットストリート店】【Madosh!cafe shibuya. Cat. St】": [
+  "牛油果咖啡 Madosh! 猫街店",
+  ""
+ ],
+ "Yoku Moku Aoyama": [
+  "Yoku Moku 青山本店",
+  ""
+ ],
+ "GYRE (ジャイル)": [
+  "GYRE 商场",
+  "造型独特的多层商场，有国际精品店和餐厅。"
+ ],
+ "ちいかわベーカリー": [
+  "Chiikawa 面包店",
+  ""
+ ],
+ "Sanyodo Book Store": [
+  "山阳堂书店",
+  "1891 年创业的小书店，外墙有壁画，楼上有展览空间。"
+ ],
+ "MUSHROOM TOKYO": [
+  "",
+  "以蘑菇为主角的小餐馆，有炖菜、汉堡和冰淇淋。"
+ ],
+ "Menchirashi": [
+  "麺散（乌冬）",
+  "轻松的小店，专做乌冬和天妇罗，也有鸡尾酒。"
+ ],
+ "Brown Rice by Neals' Yard Remedies": [
+  "",
+  "安静雅致，有绿意庭院，做创意日式素食套餐。"
+ ],
+ "青山フラワーマーケット TEAHOUSE 南青山本店": [
+  "青山花市 Teahouse 南青山本店",
+  "开在花店里的茶室，有红茶、花草茶和轻食甜点。"
+ ],
+ "Laforet Harajuku": [
+  "Laforet 原宿",
+  "大型时装商场，男女服饰和配件店，也有餐饮。"
+ ],
+ "Kushiageya namaiki": [
+  "串扬屋 なまいき",
+  "小店，专做炸串，肉类、海鲜和蔬菜都有。"
+ ],
+ "AMAM DACOTAN Omotesando store": [
+  "",
+  "温馨的面包店，有户外座位，手工面包和酥皮点心。"
+ ],
+ "Pain Au Sourire": [
+  "",
+  "可颂、布里欧修、法式吐司和热三明治，很多人买来当午饭外带。"
+ ],
+ "TOKYO Whisky Library": [
+  "",
+  "装潢华丽的复古酒廊，有下酒菜和世界各地的威士忌。"
+ ],
+ "breadworks Omotesando": [
+  "",
+  "带绿植露台的咖啡馆，有手工面包、三明治、酥皮点心和咖啡。"
+ ],
+ "フランセ 表参道本店": [
+  "Francais 表参道本店（洋果子）",
+  ""
+ ],
+ "Nanadaiemetora": [
+  "",
+  ""
+ ],
+ "Goryonsan - Shibuya": [
+  "",
+  "吧台座位、开放厨房的小店，做肉类和蔬菜串等小菜。"
+ ],
+ "THE RIGOLETTO": [
+  "",
+  "意面、肉菜和葡萄酒，店内像酒廊一样时髦。"
+ ],
+ "Antonio's": [
+  "",
+  "几十年的老意大利餐厅，传统意面、肉菜、披萨和意大利葡萄酒。"
+ ],
+ "DADAÏ THAI VIETNAMESE DIM SUM": [
+  "",
+  "用当季食材做越南菜和泰国菜，环境现代。"
+ ],
+ "Yakiniku Ushigoro Omotesandoten": [
+  "烤肉 Ushigoro 表参道店",
+  ""
+ ],
+ "Miyashita Park": [
+  "宫下公园",
+  "集餐饮和高端购物于一体，有沙滩排球场和屋顶绿地。"
+ ],
+ "Bartizan Bread Factory／バルティザン ブレッドファクトリー": [
+  "Bartizan 面包工坊",
+  ""
+ ],
+ "Center Beef Japanese Rice Bowl": [
+  "",
+  ""
+ ],
+ "Akakarashibuya Honten": [
+  "赤から 涩谷本店（辣味火锅）",
+  ""
+ ],
+ "JAPANESE ICE OUCA ジャパニーズアイス櫻花": [
+  "日式冰淇淋 櫻花",
+  "小小的冰淇淋和奶昔店，吧台座位对着街道。"
+ ],
+ "BRICK(ブリック)": [
+  "BRICK（咖喱）",
+  ""
+ ],
+ "JUNIBUN BAKERY": [
+  "",
+  "乡村风格的面包店，自制面包、点心和蛋糕，店里还卖花。"
+ ],
+ "Tsukishimamonja Okoge Shibuya": [
+  "月岛文字烧 おこげ 涩谷店",
+  ""
+ ],
+ "Yoroniku Ebisu": [
+  "よろにく 惠比寿",
+  "简洁的烤肉店，也有面和刨冰，气氛轻松。"
+ ],
+ "d47 SHOKUDO": [
+  "d47 食堂",
+  "定食代表日本 47 个都道府县的料理，餐厅有大窗。"
+ ],
+ "Menhan Shokudo Nakajima": [
+  "面饭食堂 なかじま",
+  "以分量大出名的平价食堂，专做中华汤面和煎饺。"
+ ],
+ "Moheji": [
+  "もへじ（文字烧）",
+  ""
+ ],
+ "Gyūkatsu Motomura": [
+  "炸牛排 もと村",
+  ""
+ ],
+ "Tokyo Tarako Spaghetti Shibuya": [
+  "东京明太子意面 涩谷店",
+  "意面和日式融合菜，还有海鲜，可外带。"
+ ],
+ "Tokyo Photographic Art Museum": [
+  "东京都写真美术馆",
+  "摄影专门美术馆，收藏大量日本作品，也有海外作品。"
+ ],
+ "Kajitsuenriberu Shibuya Hikarie Ten": [
+  "果实园 Liebe 涩谷 Hikarie 店",
+  ""
+ ],
+ "チリムーロ": [
+  "チリムーロ",
+  "很小的烘焙铺，做定制磅蛋糕、松饼和饼干，也有茶和咖啡。"
+ ],
+ "PIZZA SLICE": [
+  "",
+  "美式切片披萨，白色地铁砖墙配木桌，空间明亮。"
+ ],
+ "Gochiton Shibuya New South Gate": [
+  "ごちとん 涩谷新南口（猪肉汤定食）",
+  ""
+ ],
+ "Tsukishima Monja Kuuya Shibuya": [
+  "月岛文字烧 空屋 涩谷店",
+  ""
+ ],
+ "d47 Museum": [
+  "d47 Museum",
+  "一间展厅的小博物馆，展出日本 47 个都道府县的代表设计产品。"
+ ],
+ "BUY ME STAND": [
+  "",
+  "美式小咖啡馆，主打烤三明治和咖啡，早午晚都营业。",
+  "三明治"
+ ],
+ "Torikin": [
+  "",
+  ""
+ ],
+ "Izakaya Hamachan": [
+  "居酒屋 浜ちゃん",
+  ""
+ ],
+ "Komefuku": [
+  "",
+  "安静低调的小店，以米饭料理和传统小菜为主，配日本酒。"
+ ],
+ "WE ARE THE FARM 恵比寿": [
+  "We Are The Farm 惠比寿",
+  "农场直送的健康料理，乡村风装潢，有沙拉吧。"
+ ],
+ "SHIBUYA TSUTAYA": [
+  "涩谷茑屋",
+  ""
+ ],
+ "Akakarasoruebisunishiguchiten": [
+  "赤から 惠比寿西口店（辣味火锅）",
+  ""
+ ],
+ "Cafe Accueil Ebisu": [
+  "",
+  "法式乡村风咖啡馆，招牌是蛋包饭和季节限定松饼，还有啤酒花园。"
+ ],
+ "Shibuya Nishimura Fruit Parlor Dogenzaka Shop": [
+  "涩谷西村水果 Parlour 道玄坂店",
+  ""
+ ],
+ "fruits and season(フルーツアンドシーズン)": [
+  "",
+  "简单的甜品店，水果三明治种类很多，都是纯素。"
+ ],
+ "TAMAGO-TO-WATASHI Shibuya": [
+  "鸡蛋与我 涩谷店（蛋包饭）",
+  ""
+ ],
+ "健康堂整骨院 公園通り院": [
+  "健康堂整骨院 公园通院",
+  ""
+ ],
+ "ESPRESSO D WORKS 渋谷店": [
+  "ESPRESSO D WORKS 涩谷店",
+  ""
+ ],
+ "mercer brunch ebisu": [
+  "",
+  "时髦的现代咖啡馆，早午餐很受欢迎，招牌是布里欧修法式吐司。"
+ ],
+ "Chateraise Premium Yatsudoki": [
+  "Chateraise 高级店 八ヶ岳 Yatsudoki",
+  ""
+ ],
+ "Hachigatsu no Kujira": [
+  "八月的鲸鱼",
+  ""
+ ],
+ "Good Luck Curry 渋谷": [
+  "Good Luck Curry 涩谷",
+  ""
+ ],
+ "Kiwamiya": [
+  "极味屋（汉堡排）",
+  ""
+ ],
+ "Ushigoro": [
+  "烤肉 Ushigoro",
+  ""
+ ],
+ "Shinjuku Takano Fruits Parlor": [
+  "新宿高野 水果 Parlour",
+  ""
+ ],
+ "coto cafe": [
+  "",
+  "木质装潢的雅致咖啡馆，有咖啡、甜点、西式简餐和鸡尾酒。"
+ ],
+ "おでん屋たけし 新宿三丁目店": [
+  "关东煮 たけし 新宿三丁目店",
+  ""
+ ],
+ "とりや なんじゃこりゃ": [
+  "鸟屋 なんじゃこりゃ（烤鸡）",
+  ""
+ ],
+ "Gyukatsu Motomura Shinjuku Minamiguchi": [
+  "炸牛排 もと村 新宿南口店",
+  ""
+ ],
+ "Cois Espresso Club Shinjuku Gyoemmae": [
+  "Cois Espresso Club 新宿御苑前",
+  ""
+ ],
+ "Tatsuya Shinjuku": [
+  "",
+  ""
+ ],
+ "Thermae-Yu": [
+  "新宿 Thermae-Yu 温泉",
+  "引天然温泉水的浴场，有按摩、桑拿和休息室。"
+ ],
+ "Nakamuraya Bonna": [
+  "新宿中村屋 Bonna（咖喱）",
+  ""
+ ],
+ "新宿中村屋Manna": [
+  "新宿中村屋 Manna",
+  ""
+ ],
+ "PLAZA Rumineshinjukuten": [
+  "PLAZA 新宿 Lumine 店（杂货）",
+  ""
+ ],
+ "Tsurutontan Shinjuku": [
+  "つるとんたん 新宿店（乌冬）",
+  ""
+ ],
+ "Omoide Yokochō": [
+  "回忆横丁",
+  "有名的小巷，一排小摊卖简单下酒菜和酒。"
+ ],
+ "バンビ 新宿サブナード店": [
+  "Bambi 新宿 Subnade 店",
+  ""
+ ],
+ "Tenkane": [
+  "天兼",
+  "开放厨房的小店，天妇罗用筑地的蔬菜和海鲜。"
+ ],
+ "鉄板二百℃ 西新宿店": [
+  "铁板二百℃ 西新宿店",
+  ""
+ ],
+ "新宿焼肉 牛たんの檸檬": [
+  "新宿烤肉 牛舌的柠檬",
+  "主打烤牛舌的时髦烤肉店，墙上有街头涂鸦。"
+ ],
+ "Sarabeth's LUMINE 2": [
+  "Sarabeth's Lumine 2 店",
+  ""
+ ],
+ "Paul Bassett Shinjuku": [
+  "",
+  "热闹的精品咖啡店，也有早午餐，鸡蛋料理、三明治和烤芝士蛋糕。"
+ ],
+ "Takeda": [
+  "たけだ",
+  "人气街坊小馆，家常菜有炸猪排、咖喱饭和黄油煎牡蛎。"
+ ],
+ "Fruit Parlor Fukunaga": [
+  "福永水果 Parlour",
+  ""
+ ],
+ "MOCHI": [
+  "",
+  ""
+ ],
+ "Fire House": [
+  "",
+  "柜台点餐的三明治店，冷热潜艇三明治现点现做，配多种辣酱。"
+ ],
+ "Tokyo Light Blue Hongo-3": [
+  "",
+  ""
+ ]
+}
